@@ -21,17 +21,17 @@ It focuses on delivering relevant, structured, and easily retrievable results th
 
 Smart Search provides a unified set of capabilities that enable seamless information retrieval across web and third-party sources.
 
-* **Web Search Integration**
-  * `get_web_search_results`: Retrieve summarized web search results for general queries.
-  * `get_web_search_urls`: Return a structured list of relevant URLs based on search intent.
-  * `get_web_page`: Fetch and extract content from a specific web page.
-  * `get_web_page_snippets`: Retrieve key text snippets from web content.
-  * `get_web_page_keypoints`: Generate concise key points from a given web page.
-* **Third-Party Application Search**
-  * `search_github`: Find repositories, issues, or code references in GitHub.
-  * `search_google_calendar`: Retrieve events or meeting details from Google Calendar.
-  * `search_google_drive`: Search files and documents within Google Drive.
-  * `search_google_mail`: Locate emails and related content from Gmail.
+| Category                       | Function                   | Description                                                        |
+|------------------------------- |--------------------------- |--------------------------------------------------------------------|
+| **Web Search Integration**     | `get_web_search_results`   | Summarizes web search results for general queries.                  |
+|                                | `get_web_search_urls`      | Provides a structured list of URLs relevant to your search.         |
+|                                | `get_web_page`             | Fetches and extracts content from a specific web page.              |
+|                                | `get_web_page_snippets`    | Retrieves key text snippets from web content.                       |
+|                                | `get_web_page_keypoints`   | Generates concise key points from web pages.                        |
+| **Third-Party App Search**     | `search_github`            | Finds repositories, issues, or code in GitHub.                      |
+|                                | `search_google_calendar`   | Retrieves events or meeting details from Google Calendar.           |
+|                                | `search_google_drive`      | Searches files and documents within Google Drive.                   |
+|                                | `search_google_mail`       | Locates emails and related content from Gmail.                      |
 
 Together, these capabilities allow Smart Search to serve as a centralized search layer that connects data from both public and private sources.
 
